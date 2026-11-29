@@ -1,0 +1,368 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #080b14;
+    --surface: #111725;
+    --primary: #8b5cf6;
+    --text: #f5f5f7;
+    --muted: #a1a7b5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+.header {
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.nav-button,
+.primary-button {
+    background: var(--primary);
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: #7542e8;
+    transform: translateY(-2px);
+}
+
+.hero {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.tag {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.1;
+    letter-spacing: -3px;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero-content > p,
+.section-heading > p,
+.contact > p {
+    color: var(--muted);
+    max-width: 480px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 32px;
+}
+
+.secondary-button {
+    border: 1px solid #343b4b;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.secondary-button:hover {
+    border-color: var(--primary);
+}
+
+.hero-card {
+    min-height: 390px;
+    border-radius: 24px;
+    background: linear-gradient(145deg, #24194b, #111725 70%);
+    border: 1px solid #39305d;
+    padding: 35px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+}
+
+.card-circle {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a78bfa, #6d28d9);
+    filter: blur(2px);
+    opacity: 0.65;
+    top: -80px;
+    right: -70px;
+}
+
+.hero-card-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-card-content span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #c4b5fd;
+}
+
+.hero-card-content h2 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.hero-card-content p {
+    color: #c5c0d6;
+    font-size: 13px;
+}
+
+.services {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.about h2,
+.contact h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 12px 0;
+    letter-spacing: -1.5px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: var(--surface);
+    border: 1px solid #242c3b;
+    border-radius: 14px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+}
+
+.service-number {
+    color: var(--primary);
+    font-weight: 800;
+}
+
+.service-card h3 {
+    margin: 20px 0 10px;
+    font-size: 20px;
+}
+
+.service-card p,
+.about p {
+    color: var(--muted);
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding-top: 80px;
+    padding-bottom: 100px;
+    border-top: 1px solid #202637;
+}
+
+.contact {
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid #242c3b;
+    border-radius: 20px;
+    padding: 75px 25px;
+    margin-bottom: 100px;
+}
+
+.contact > p {
+    margin: 0 auto 28px;
+}
+
+.footer {
+    border-top: 1px solid #202637;
+    padding: 35px 0;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 60px;
+    }
+
+    .hero-card {
+        min-height: 300px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Mobile menu */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: var(--surface);
+        border: 1px solid #242c3b;
+        border-radius: 12px;
+        flex-direction: column;
+        gap: 18px;
+        z-index: 10;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-button {
+        display: none;
+    }
+}
+
+/* Smooth entrance animations */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
